@@ -29,5 +29,8 @@ namespace LiBook.Models
         {
             return new ApplicationDbContext();
         }
+
+        public DbSet<Room> Rooms { get; set; }
+
     }
 }

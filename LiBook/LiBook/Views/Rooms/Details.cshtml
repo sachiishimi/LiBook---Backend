@@ -1,0 +1,58 @@
+﻿@model LiBook.Models.Room
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Details</title>
+</head>
+<body>
+    <div>
+        <h4>Room</h4>
+        <hr />
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.RoomName)
+            </dt>
+    
+            <dd>
+                @Html.DisplayFor(model => model.RoomName)
+            </dd>
+    
+            <dt>
+                @Html.DisplayNameFor(model => model.RoomFor)
+            </dt>
+    
+            <dd>
+                @Html.DisplayFor(model => model.RoomFor)
+            </dd>
+    
+            <dt>
+                @Html.DisplayNameFor(model => model.RoomStatus)
+            </dt>
+    
+            <dd>
+                @Html.DisplayFor(model => model.RoomStatus)
+            </dd>
+    
+            <dt>
+                @Html.DisplayNameFor(model => model.IsArchived)
+            </dt>
+    
+            <dd>
+                @Html.DisplayFor(model => model.IsArchived)
+            </dd>
+    
+        </dl>
+    </div>
+    <p>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.RoomId }) |
+        @Html.ActionLink("Back to List", "Index")
+    </p>
+</body>
+</html>
